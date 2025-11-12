@@ -12,8 +12,6 @@ A responsive digital clock built with JavaScript, HTML, and CSS. Updates in real
 - CSS
 - JavaScript
 
-## Demo
-
 
 ## How to Run
 1. Clone the repo:
