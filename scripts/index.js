@@ -1,16 +1,16 @@
 function updateClock() {
-  const now = new Date();
 
-  // Hours, Minutes, Seconds
+  // getting date info
+  const now = new Date();
   let hours = now.getHours();
   const minutes = now.getMinutes();
   const seconds = now.getSeconds();
 
-  // AM/PM
+
   const ampm = hours >= 12 ? "PM" : "AM";
   hours = hours % 12 || 12; // Convert to 12-hour format
 
-  // Day & Date
+
   const days = [
     "Sunday",
     "Monday",
@@ -27,7 +27,7 @@ function updateClock() {
     "day-date"
   ).textContent = `${dayName}, ${day}/${month}`;
 
-  // Update HTML
+  // Updating HTML
   document.getElementById("hours").textContent = String(hours).padStart(2, "0");
   document.getElementById("minutes").textContent = String(minutes).padStart(
     2,
@@ -40,6 +40,6 @@ function updateClock() {
   document.getElementById("ampm").textContent = ampm;
 }
 
-// Initial call & interval
+// Calling update function
 updateClock();
 setInterval(updateClock, 1000);
